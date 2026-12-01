@@ -23,10 +23,10 @@ SOL = makefun_bot.LAMPORTS_PER_SOL
 
 # --- launch filter (decided in the first slots after creation) ---
 MAX_ENTRY_AGE = 3
-MIN_RESERVE = 500_000_000
+MIN_RESERVE = 2_000_000_000
 MAX_RESERVE = 30_000_000_000
-MAX_CREATOR_BUY = 2_500_000_000
-MAX_OTHER_BUYERS = 3
+MAX_CREATOR_BUY = 1_500_000_000
+MAX_OTHER_BUYERS = 1
 
 # --- sizing ---
 STAKE = 80_000_000
